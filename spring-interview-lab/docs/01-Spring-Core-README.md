@@ -551,6 +551,60 @@ private PaymentService paymentService;
 
 ---
 
+#Spring Bean Lifecycle – correct order
+
+```
+BeanDefinition creation
+
+Spring stores bean metadata: class, scope, dependencies, init method and destroy method.
+
+
+
+Bean instantiation
+
+Spring creates the object using its constructor.
+
+
+
+Dependency injection
+
+Spring injects dependencies through constructor, setter or field injection.
+
+
+
+Aware interfaces
+
+For example, BeanNameAware and ApplicationContextAware.
+
+
+
+BeanPostProcessor – before initialization
+
+postProcessBeforeInitialization() executes.
+
+
+
+Initialization callbacks
+
+@PostConstruct, InitializingBean.afterPropertiesSet() and custom init method.
+
+
+
+BeanPostProcessor – after initialization
+
+postProcessAfterInitialization() executes. A proxy may be returned here.
+
+
+
+Bean is ready to use
+
+
+
+Bean destruction
+
+@PreDestroy, DisposableBean.destroy() and custom destroy method.
+```
+
 # 17. Spring Core Cheat Sheet
 
 ```
