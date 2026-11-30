@@ -1,4 +1,4 @@
-package com.interview.labs.jpa.service;
+package com.interview.labs.jpa.nPlusOne;
 
 import com.interview.labs.jpa.dto.BookResponse;
 import com.interview.labs.jpa.dto.StudentResponse;
