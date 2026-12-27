@@ -1,0 +1,8 @@
+
+
+app:
+  employee:
+    name: John
+    email: john@gmail.com
+    age: 25
+    department: IT
