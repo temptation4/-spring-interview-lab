@@ -1,4 +1,4 @@
-# 🧪 Spring Interview Lab
+# 🧪 Spring Interview Lab 
 
 A runnable Spring Boot playground built to *see*  concepts happen, not just read about them — every topic below is backed by real code in this repo and a real endpoint you can hit.
 
